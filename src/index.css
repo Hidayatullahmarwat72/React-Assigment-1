@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  width: 50%;
+  justify-content: center;
+  text-align: center;
+  display: flex;
+  padding-left: 317px;
+}
+
+.profile-container {
+  text-align: center;
+  padding: 30px;
+}
+
+.name {
+  color: #333;
+}
+
+.bio {
+  max-width: 300px;
+  margin: 10px auto;
+}
+
+.profile-image {
+  width: 50px;
+  border-radius: 50%;
+  margin: 20px 0;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list li {
+  background: #007bff;
+  color: white;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.footer {
+  margin-top: 20px;
+  color: gray;
+}
